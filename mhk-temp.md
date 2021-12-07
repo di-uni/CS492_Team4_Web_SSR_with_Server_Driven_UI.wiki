@@ -4,10 +4,10 @@ Our project is developing render server and web server to implement N pages of N
 
 This wiki contains the following pages:
 
-Introduction - This page
-Getting Started
-Structure
-Mock data
-Pages
-Reusable Components
-Naver 공유하기 api
+- Introduction - This page
+- Getting Started
+- Structure
+- Mock data
+- Pages
+- Reusable Components
+- Naver 공유하기 api
