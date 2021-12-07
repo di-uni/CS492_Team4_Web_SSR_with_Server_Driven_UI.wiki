@@ -7,6 +7,9 @@ This wiki contains the following pages:
 - Introduction - This page
 - Getting Started
 - Structure
+    - Web server: 
+    - Render server: 
+    - DB server: 
 - Mock data
 - Pages
 - Reusable Components
