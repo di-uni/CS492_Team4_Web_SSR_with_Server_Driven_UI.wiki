@@ -165,7 +165,7 @@ Naver 공유하기 api
     "view_more": "https://m.search.naver.com/search.naver?where=m_view&sm=mtb_nrm&query=%ED%8C%8C%EB%A6%AC&mode=normal&nso=" 
 }
 ```
-- 참고사항: 모든 키워드에 대하여 "전체", "카페", "날씨" 3가지 태그에 한해서 구현했습니다.
+- 참고사항: 경주 불국사, 파리 키워드에 대하여 "전체", "카페", "날씨" 3가지 태그에 한해서 구현했습니다.
 
 - review: VIEW 페이지 json data for each keywords
     - tags: tags are for list of tags to click.
