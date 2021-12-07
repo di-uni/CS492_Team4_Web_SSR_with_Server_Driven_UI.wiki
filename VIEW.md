@@ -10,9 +10,15 @@ Naver 공유하기 api
 
 # Mock data
 ## 이미지
+
+<img width="770" alt="스크린샷 2021-12-07 오후 9 38 50" src="https://user-images.githubusercontent.com/41234227/145030551-02106331-2160-4e15-8da6-ba3bdc3b0ebd.png">
+
+
+
+
 ```
 {"photo": {
-    "tags": [
+    "tags": [ 
         {
             "tag_name": "프랑스"
             "tag_image_url": "url1"
@@ -35,6 +41,12 @@ Naver 공유하기 api
     }
 }
 ```
+
+### tags <br>
+tags are for list of tags to click. When you click each tags, you will move to **tagURL** link. <br>
+### images <br>
+images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image.
+
 ## VIEW
 ```
 "review": {
