@@ -54,7 +54,7 @@ Naver 공유하기 api
 <br>
 
 ## VIEW
-<img width="850" alt="스크린샷 2021-12-07 오후 9 07 02" src="https://user-images.githubusercontent.com/41234227/145026291-b291f91d-5565-4abf-b9f4-9179270d98e2.png">
+<img width="767" alt="스크린샷 2021-12-08 오전 12 02 02" src="https://user-images.githubusercontent.com/41234227/145053370-d121a053-d91f-46d7-b883-5e8aa4054ee3.png">
 <br>
 <br>
 
@@ -199,8 +199,25 @@ Naver 공유하기 api
 
 ## VIEW
 
-### Preview
-<img width="850" alt="스크린샷 2021-12-07 오후 9 07 02" src="https://user-images.githubusercontent.com/41234227/145026291-b291f91d-5565-4abf-b9f4-9179270d98e2.png">
+<참고사항> 3개의 태그에 대해서만 구현 <br>
+
+Keywords: 불국사, 파리 <br>
+Tags: 전체, 카페글, 날씨 <br>
+
+
+There are 3 view options of VIEW page - Basic, Timeline, Multimedia. Each can be chosen by clicking top right most 3 icons like below.
+
+<img width="118" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
+
+### View Basic
+<img width="767" alt="스크린샷 2021-12-08 오전 12 02 02" src="https://user-images.githubusercontent.com/41234227/145053370-d121a053-d91f-46d7-b883-5e8aa4054ee3.png">
+<img width="766" alt="스크린샷 2021-12-08 오전 12 04 37" src="https://user-images.githubusercontent.com/41234227/145053813-45c96286-6dd9-4e32-b54f-16501a1da720.png">
+
+### View Timeline
+<img width="767" alt="스크린샷 2021-12-08 오전 12 05 15" src="https://user-images.githubusercontent.com/41234227/145053918-fdbfc23e-2029-49e2-86a1-06cce2ebb1ff.png">
+
+### View Multimedia
+<img width="764" alt="스크린샷 2021-12-08 오전 12 06 32" src="https://user-images.githubusercontent.com/41234227/145054151-2a5eb870-01b6-4adc-bd0f-497476de0522.png">
 
 
 # Reusable Components
