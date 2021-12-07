@@ -8,10 +8,10 @@ Pages
 Reusable Components
 Naver 공유하기 api
 
-Mock data 파트
+# Mock data
 
 
-Pages
+# Pages
 
 ## VIEW
 
@@ -19,7 +19,7 @@ Pages
 <img width="850" alt="스크린샷 2021-12-07 오후 9 07 02" src="https://user-images.githubusercontent.com/41234227/145026291-b291f91d-5565-4abf-b9f4-9179270d98e2.png">
 
 
-Reusable Components
+# Reusable Components
 
 ### MoreContent
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
