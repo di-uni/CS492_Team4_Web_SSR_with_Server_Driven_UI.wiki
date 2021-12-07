@@ -10,5 +10,5 @@ This wiki contains the following pages:
 - Structure
 - Mock data
 - Pages
-- Reusable component
+- Reusable Components
 - naver 공유하기 api
