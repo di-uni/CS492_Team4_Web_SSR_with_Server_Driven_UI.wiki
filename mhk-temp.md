@@ -41,14 +41,14 @@ This wiki contains the following pages:
                 - tablisthref: array of string(for bulguksa page header tab button link), tablist and tablisthref should match 1:1.
             - first_card : json(for bulguksa first view of all page)
                 - relimg: json(for bulguksa first&third page image scroll)
-                    - imgs: array of string(image source)
-                    - hrefs: array of string(image link for third page)
-                    - ratios: array of number(image width/height ration)
+                    - imgs: array of string(image source), imgs, hrefs and ratios should match 1:1.
+                    - hrefs: array of string(image link for third page), imgs, hrefs and ratios should match 1:1.
+                    - ratios: array of number(image width/height ration), imgs, hrefs and ratios should match 1:1.
                     - ahref: array of string(image link for first page)
                 - middletitle: json(for bulguksa first page title)
                     - text: string(title)
                     - href: string(link)
-                - detailinfo: array of string and string or array of string and undefined or array of string(for bulguksa first&second page table)
+                - detailinfo: array of 0. string(title) and 1. string or array of string(body) and 2. undefined or array of string(link)
                 - textexpand: string(for bulguksa first page desciprtion)
                 - buttonarea: json(for bulguksa first&second page button)
                     - mapURL: string(map button link)
@@ -73,7 +73,7 @@ This wiki contains the following pages:
                 - dict_more: string(for bulguksa second page more content)
             - third_card_basic : json(for bulguksa third view of second page)
                 - text: string(for bulguksa second page title)
-                - detailinfo: array of string and array of string(for bulguksa third page table)
+                - detailinfo: array of 0. string(title) and 1. array of string(body) and 2. array of string(link)
     - Wiki(for all keyword): 
         - wiki_posts : array of json(for wiki post card component)
             - publisherURL : string(for post card header link)
