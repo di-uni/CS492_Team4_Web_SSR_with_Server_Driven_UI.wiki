@@ -13,8 +13,9 @@ Naver 공유하기 api
 
 <img width="770" alt="스크린샷 2021-12-07 오후 9 38 50" src="https://user-images.githubusercontent.com/41234227/145030551-02106331-2160-4e15-8da6-ba3bdc3b0ebd.png">
 
-
-
+<br>
+<br>
+<br>
 
 ```
 {"photo": {
@@ -41,30 +42,24 @@ Naver 공유하기 api
     }
 }
 ```
-
-### tags <br>
+### tags
 tags are for list of tags to click. When you click each tags, you will move to **tagURL** link. <br>
-### images <br>
+### images 
 images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image.
-
+<br>
+<br>
 ## VIEW
 ```
 "review": {
     "tags": [
         {
-            "tag_name": "전체",
-            "tag_image_url": "/images/photos/photos_tag_images/paris_tag1.png",
-            "tagURL": "https://m.search.naver.com/search.naver?where=m_image&mode=imgonly&nso=so%3Ar%2Ca%3Aall%2Cp%3Aall&sm=mtb_imt&query=%ED%94%84%EB%9E%91%EC%8A%A4%20%ED%8C%8C%EB%A6%AC&pq=%ED%8C%8C%EB%A6%AC"
+            "tag_name": "전체"
         },
         {
-            "tag_name": "카페글",
-            "tag_image_url": "/images/photos/photos_tag_images/paris_tag2.png",
-            "tagURL" : "https://m.search.naver.com/search.naver?where=m_image&mode=imgonly&nso=so%3Ar%2Ca%3Aall%2Cp%3Aall&sm=mtb_imt&query=%ED%8C%8C%EB%A6%AC%20%EA%B5%AD%EA%B8%B0&pq=%ED%8C%8C%EB%A6%AC"
+            "tag_name": "카페글"
         },
         {
-            "tag_name": "날씨",
-            "tag_image_url": "/images/photos/photos_tag_images/paris_tag3.png",
-            "tagURL": "https://m.search.naver.com/search.naver?where=m_image&mode=imgonly&nso=so%3Ar%2Ca%3Aall%2Cp%3Aall&sm=mtb_imt&query=%ED%8C%8C%EB%A6%AC%20%EC%A7%80%EB%8F%84&pq=%ED%8C%8C%EB%A6%AC"
+            "tag_name": "날씨"
         },
         ...
       ],
@@ -102,7 +97,8 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
                 "link_url": "https://m.blog.naver.com/amy201427/222541103184"
                 }
             ]
-        }, ...
+        }, 
+        ...
     ],
     "view_cafe_posts": [
         { 
@@ -127,7 +123,8 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
                 "넘 부러워요ㅠㅠ좋은시간 보내고 오세요!!",
                 "거리 풍경 보면서 저 거리 풍경에 한국 간판을 달면 어떤 모습일까 상상해 봅니다. 우리나라도 간판 규정좀 만들어서 통일했으면 ㅠㅠ 신혼여행 축하드리고 좋은시간 보내세요~"
             ]
-        },...
+        },
+        ...
     ],
     "view_weather_posts": [
         { 
@@ -182,7 +179,8 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
             "comments": [
             ],
             "gray_link": ""
-        },...
+        },
+        ...
     ],
     "view_more": "https://m.search.naver.com/search.naver?where=m_view&sm=mtb_nrm&query=%ED%8C%8C%EB%A6%AC&mode=normal&nso=" 
 }
