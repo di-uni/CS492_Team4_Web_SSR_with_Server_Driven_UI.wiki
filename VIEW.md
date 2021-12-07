@@ -15,7 +15,6 @@ Naver 공유하기 api
 
 <br>
 <br>
-<br>
 
 ```
 {"photo": {
@@ -43,12 +42,16 @@ Naver 공유하기 api
 }
 ```
 ### tags
-tags are for list of tags to click. When you click each tags, you will move to **tagURL** link. <br>
+tags are for list of tags to click. **tag_name** is name of the tag, **tag_image_url** is little photo loading path comes with tag. When you click each tags, you will move to **tagURL** link. <br>
 ### images 
 images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image.
 <br>
 <br>
 ## VIEW
+<img width="850" alt="스크린샷 2021-12-07 오후 9 07 02" src="https://user-images.githubusercontent.com/41234227/145026291-b291f91d-5565-4abf-b9f4-9179270d98e2.png">
+<br>
+<br>
+
 ```
 "review": {
     "tags": [
@@ -82,12 +85,7 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
                 {"tag_name": "파리라발레빌리지",
                 "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%ED%8C%8C%EB%A6%AC%EB%9D%BC%EB%B0%9C%EB%A0%88%EB%B9%8C%EB%A6%AC%EC%A7%80"
                 },
-                {"tag_name": "파리아울렛",
-                "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%ED%8C%8C%EB%A6%AC%EC%95%84%EC%9A%B8%EB%A0%9B"
-                },
-                {"tag_name": "FURLA백팩",
-                "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=FURLA%EB%B0%B1%ED%8C%A9"
-                }
+                ...
             ],
             "more_links": [
                 {"link_name": "초겨울보다 늦가을이란 말이 어울리는 11월의 파리(#11월파리 #파리11월)",
@@ -95,7 +93,8 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
                 },
                 {"link_name": "최근에 간 프랑스 파리 카페 & 레스토랑(#프랑스카페 #파리카페)",
                 "link_url": "https://m.blog.naver.com/amy201427/222541103184"
-                }
+                },
+                ...
             ]
         }, 
         ...
@@ -140,51 +139,38 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
             "relation": "",
             "tags": [
                 {"tag_name": "파리",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%ED%8C%8C%EB%A6%AC"
-                    },
-                    {"tag_name": "파리여행",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%ED%8C%8C%EB%A6%AC%EC%97%AC%ED%96%89"
-                    },
-                    {"tag_name": "Paris",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=Paris"
-                    },
-                    {"tag_name": "versailles",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=versailles"
-                    },
-                    {"tag_name": "바토무슈",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%EB%B0%94%ED%86%A0%EB%AC%B4%EC%8A%88"
-                    },
-                    {"tag_name": "에펠탑",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%EC%97%90%ED%8E%A0%ED%83%91"
-                    },
-                    {"tag_name": "Eiffeltower",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=Eiffeltower"
-                    },
-                    {"tag_name": "eurotunnel",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=eurotunnel"
-                    },
-                    {"tag_name": "유로터널",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%EC%9C%A0%EB%A1%9C%ED%84%B0%EB%84%90"
-                    },
-                    {"tag_name": "차타고파리가기",
-                    "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%EC%B0%A8%ED%83%80%EA%B3%A0%ED%8C%8C%EB%A6%AC%EA%B0%80%EA%B8%B0"
-                    }
+                 "tagURL":"https://m.search.naver.com/search.naver?where=m_view&sm=mtb_viw.all&query=%ED%8C%8C%EB%A6%AC"
+                },
+                ...
             ],
             "more_links": [
                 {"link_name":"유럽배낭여행/ 어머나?안덥? 파리8월날씨 &옷차림(ft.에펠뷰 파리맛집,미슐랭)(#파리맛집 #유럽배낭여행)",
                 "link_url": "https://m.blog.naver.com/hoti7746/221826209737"},
                 {"link_name":"9월 유럽여행 / 파리 날씨! 선선한 가을, 감성충 취향저격~(#9월유럽여행 #9월파리날씨)",
-                "link_url": "https://m.blog.naver.com/hoti7746/221512275402"}
+                "link_url": "https://m.blog.naver.com/hoti7746/221512275402"},
+                ...
             ],
             "comments": [
             ],
-            "gray_link": ""
+            "gray_link": {"gray_tag":"파리여행", "link":"https://in.naver.com/hug387/challenge/keyword/111162005745792"}
         },
         ...
     ],
     "view_more": "https://m.search.naver.com/search.naver?where=m_view&sm=mtb_nrm&query=%ED%8C%8C%EB%A6%AC&mode=normal&nso=" 
 }
 ```
+### tags
+tags are for list of tags to click. **tag_name** is name of the tag. If you click the tag, the contents of VIEW page will be changed according to it. <br>
+### view_posts
+images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
+### view_cafe_posts
+images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
+### view_weather_posts
+images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
+<br>
+<br>
+
+
 # Pages
 
 ## VIEW
