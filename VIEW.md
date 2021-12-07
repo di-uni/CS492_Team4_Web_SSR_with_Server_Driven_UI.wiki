@@ -41,12 +41,18 @@ Naver 공유하기 api
     }
 }
 ```
-### tags
-tags are for list of tags to click. **tag_name** is name of the tag, **tag_image_url** is little photo loading path comes with tag. When you click each tags, you will move to **tagURL** link. <br>
-### images 
-images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image.
+- photo: 이미지 페이지 json data for each keywords
+    - tags: json(list of tags to click)
+        - tag_name: string(name of the tag)
+        - tag_image_url: string(little photo loading path comes with tag_name)
+        - tagURL: string(When you click each tags, you will move to tagURL link)
+    - images: json(9 images listed in grid view)
+        - img_path: (path for loading image)
+        - img_url: (links when you click image)
+    - image_more: string(link for '이미지 더보기') 
+
 <br>
-<br>
+
 ## VIEW
 <img width="850" alt="스크린샷 2021-12-07 오후 9 07 02" src="https://user-images.githubusercontent.com/41234227/145026291-b291f91d-5565-4abf-b9f4-9179270d98e2.png">
 <br>
@@ -159,15 +165,33 @@ images are for 9 images listed in grid view. Each image has **img_path** for loa
     "view_more": "https://m.search.naver.com/search.naver?where=m_view&sm=mtb_nrm&query=%ED%8C%8C%EB%A6%AC&mode=normal&nso=" 
 }
 ```
-### tags
-tags are for list of tags to click. **tag_name** is name of the tag. If you click the tag, the contents of VIEW page will be changed according to it. <br>
-### view_posts
-images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
-### view_cafe_posts
-images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
-### view_weather_posts
-images are for 9 images listed in grid view. Each image has **img_path** for loading image and **img_url** for links when you click image. <br>
-<br>
+- 참고사항: 모든 키워드에 대하여 "전체", "카페", "날씨" 3가지 태그에 한해서 구현했습니다.
+
+- review: VIEW 페이지 json data for each keywords
+    - tags: tags are for list of tags to click.
+        - tag_name: name of the tag. If you click the tag, the contents of VIEW page will be changed according to it.
+    - view_posts, view_cafe_posts, view_weather_posts: json(for each posts in VIEW section with tag "전체", "카페", "날씨")
+        - publisherURL: string(for post card header link)
+        - publisherImgURL: string(for post card header thumbnail image)
+        - date: string(created date of post)
+        - postURL: string(for post card body link)
+        - title: string(for post card header title text)
+        - contents: string(for post card body text)
+        - contentsImgURL: string(link for post image)
+        - imgNum: integer(number of images)
+        - relation: string(not used)
+        - tags: json(for gray box tags in each posts)
+            - tag_name: string(name for each tags)
+            - tagURL: string(link for each tags)
+        - more_links: json(for more posts of this publisher)
+            - link_name: string(name of the post)
+            - link_url: string(link for each posts)
+        - comments: array of strings(for comments in cafe posts)
+        - gray_link: json(for GrayBoxLink of each posts) 
+            - gray_tag: string(text for hashtag)
+            - link: string(link for graybox posts)
+    - view_more: link for 'VIEW 더보기' 
+
 <br>
 
 
