@@ -47,5 +47,5 @@ Open https://localhost:4000 to view it in the browser.
 ### View option
 ```
 ?id : Default : Bulguksa, Possible(only one id) : ex) id=Bulgulsa, id=Paris, id=WorkLaterDrinkNow, Impossible : Other keywords
-?view : Default : all, Possible(multiple views) : ex) view[]=view&view[]=influencer&view[]=photo, Impossible : Nothing(But not loaded)
+?view : Default : all, Possible(multiple views) : ex) view[]=view, view[]=influencer&view[]=photo, Impossible : Nothing(But not loaded)
 ```
