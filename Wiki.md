@@ -41,3 +41,33 @@
             - link_url: string(for post card body link list link)
     - wiki_more : string(for more content)
 ```
+
+# Pages
+- Wiki post card가 반복되어서 나타난다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-0.png>
+<br>
+<br>
+
+
+- header와 body로 구성되었다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-1.png>
+<br>
+<br>
+
+
+- header에는 thumbnail, title, subtitle로 되어있고 각 부분에 링크가 걸려있다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-2.png>
+<br>
+<br>
+
+
+- header 우측 상단의 button은 클릭 시 morevert 항목을 불러오고, 지운다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-4.png>
+<br>
+<br>
+
+
+- body에는 link의 list, discription으로 되어있고, link의 list는 각 항목마다 다른 페이지로 링크가 걸려있다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-3.png>
+<br>
+<br>
