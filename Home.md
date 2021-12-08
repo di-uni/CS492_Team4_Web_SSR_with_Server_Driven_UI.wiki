@@ -9,7 +9,11 @@ This wiki contains the following pages:
 - Getting Started
 - Structure
 - Pages
-    - Mock data
-    - Page detail
+    - View
+        - Mock data
+        - Page detail
+    - influencer
+        - Mock data
+        - Page detail
 - Reusable Components
 - Naver 공유하기 api
