@@ -8,7 +8,7 @@ This wiki contains the following pages:
 - Introduction - This page
 - Getting Started
 - Structure
-- Mock data
 - Pages
+    - Mock data
 - Reusable Components
 - Naver 공유하기 api
