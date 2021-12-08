@@ -23,7 +23,7 @@
 
 - 전체화면 속 스크롤 이벤트 시의 헤더    
      : 스크롤 이벤트 시에도 헤더를 확인할 수 있도록 sticky 기능을 사용하였고, 스크롤 이벤트가 발생하면 일부 정보는 hidden 처리된 것을 확인할 수 있다.       
-    <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/header_scrolled_fullscreen.png>    
+    <img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/header_scrolled_fullscreen.png>    
 
 
 
@@ -43,8 +43,8 @@
    <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold.png>       
 
 - 사용예시
-<img height=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen.png>    
-<img height=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold_fullscreen.png>    
+<img height=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen.png>    
+<img height=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold_fullscreen.png>    
      기본 ( 4개의 동영상 리스트, '펼쳐보기' 버튼 ) - 펼쳐보기 버튼 클릭시 ( 8개의 동영상 리스트, '접기'로 버튼의 UI가 변경됨 ) 
 
 
