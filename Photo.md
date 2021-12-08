@@ -59,6 +59,7 @@
     }
 }
 ```
+```
 - photo: 이미지 페이지 json data for each keywords
     - tags: json(list of tags to click)
         - tag_name: string(name of the tag)
@@ -68,5 +69,6 @@
         - img_path: (path for loading image)
         - img_url: (links when you click image)
     - image_more: string(link for '이미지 더보기') 
+```
 
 <br>
