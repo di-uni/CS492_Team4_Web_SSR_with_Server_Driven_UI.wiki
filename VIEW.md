@@ -11,7 +11,7 @@
 
 <img width="170" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
 
-**Basic| Timeline | Multimedia** <br>
+**Basic | Timeline | Multimedia** <br>
 
 이 아이콘 3개 클릭을 통해 뷰 방식을 전환할 수 있다.
 <br>
