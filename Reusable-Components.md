@@ -18,6 +18,47 @@
     - 'keep 바로가기' 기능 - 클릭시 Naver Keep 페이지 ( https://keep.naver.com ) 으로 연결
 
 ----
+### PostCard
+- View의 Basic, News, Wiki 페이지에서 사용되고, 사용되는 페이지마다 조금씩 다른 UI를 return한다.   
+      <img width=100px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/postcard_view.png>    
+    (View의 Basic 속 PostCard)     
+
+    <img width=600px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news/body.png>
+      (News 속 PostCard)      
+
+    <img width=600px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_in_postcard.png>    
+     (Wiki 속 PostCard)     
+
+- Post publisher 정보를 나타내는 header와 post contents로 구성된다.
+- Header에는 작성자, 작성자와 관련된 이미지, 작성날짜, post 제목 등이 있다.
+- 날짜는 DateConvertor function을 이용해 millisecond 값을 적절한 string으로 변환한다.
+- contents에는 post content와 그와 관련된 이미지, 부가 정보 등이 있다.
+
+----
+### DateConvertor
+millisecond를 특정 규칙에 맞게 string으로 변환해주는 함수이다.   
+현재 날짜와 input으로 받은 millisecond의 차이가 일주일이 되지 않으면 'n일 전'으로, 차이가 만 하루가 되지 않으면 'n시간 전',    
+이외의 경우에는 'YYYY.MM.DD.'의 형태인 string 값으로 반환한다.
+```javascript
+function DateConvertor(str_postDate) {
+    const now = new Date()
+    var postDate = new Date(parseInt(str_postDate))
+    var dateText = ""
+    var dateDiff = Math.floor((now.getTime()-postDate.getTime())/(1000*3600*24))
+    if (dateDiff == 0) {  // 현재 날짜와의 차이가 하루 미만인 경우
+        var hourDiff = Math.floor((now.getTime()-postDate.getTime())/(1000*3600))
+        dateText = hourDiff + "시간 전"
+    } else if (dateDiff < 8) {  // 현재 날짜와의 차이가 일주일 미만인 경우
+        dateText = dateDiff + "일 전"
+    } else {  // 그 외의. 경우
+        dateText = dateFormat(postDate)
+    }
+    return dateText
+}
+```
+
+
+----
 ### MoreContent
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
 
