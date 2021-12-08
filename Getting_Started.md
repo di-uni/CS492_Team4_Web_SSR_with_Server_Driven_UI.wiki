@@ -66,7 +66,7 @@ examples)
     (술꾼도시여자들) http://localhost:4000/?id=WorkLaterDrinkNow 
 ```
 2. view 선택   
-    view 옵션은 url 뒤에 views를 key로 하는 query string을 추가함으로써 선택할 수 있다.   
+view 옵션은 url 뒤에 views를 key로 하는 query string을 추가함으로써 선택할 수 있다.   
 ```
 views[]={view_type}
 Default : all
