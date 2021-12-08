@@ -46,14 +46,20 @@
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-1.png>
 <br>
 <br>
+
+
 #### Datailinfo
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-2.png>
 <br>
 <br>
+
+
 #### Textexpand
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-3.png>
 <br>
 <br>
+
+
 #### Buttonarea
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-4.png>
 <br>
