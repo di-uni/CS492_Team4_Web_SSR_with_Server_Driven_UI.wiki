@@ -48,7 +48,7 @@
     - wiki_more : string(for more content)
 ```
 
-# Page detail
+# Page Details
 - Wiki post card가 반복되어서 나타난다.
 - header와 body로 구성되었다.
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-1-1.png>
