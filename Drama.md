@@ -44,11 +44,13 @@
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold.png>    
 
 
-- 기본
+- 기본 ( 4개의 동영상 리스트 )
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen.png>    
-- 펼쳐보기 버튼 클릭시
+
+- 펼쳐보기 버튼 클릭시 ( 8개의 동영상 리스트 )
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen2.png>    
-- 접기 버튼 클릭시
+
+- 접기 버튼 클릭시 ( 4개의 동영상 리스트 )
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold_fullscreen.png>    
 
 ## Mockdata
