@@ -5,7 +5,7 @@ Web_SSR_with_Server_Driven_UI is from KAIST CS492 class.
 
 This wiki contains the following pages:
 
-- Introduction - This page
+- [Introduction](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki) - This page
 - Getting Started
 - [Structure](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Structure)
 - [Pages](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Pages)
