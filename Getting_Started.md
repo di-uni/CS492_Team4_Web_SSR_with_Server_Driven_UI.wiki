@@ -60,9 +60,9 @@ Possible(only one id) : ex) ?id=Bulguksa, ?id=Paris, ?id=WorkLaterDrinkNow
 Impossible : Other keywords
 ```
 
-    (불국사)  ```http://localhost:4000/?id=Bulguksa```     
-    (파리)   ```http://localhost:4000/?id=Paris```    
-    (술꾼도시여자들) ```http://localhost:4000/?id=WorkLaterDrinkNow```  
+    (불국사) http://localhost:4000/?id=Bulguksa     
+    (파리)   http://localhost:4000/?id=Paris    
+    (술꾼도시여자들) http://localhost:4000/?id=WorkLaterDrinkNow 
 
 2. view 선택   
     view 옵션은 url 뒤에 views를 key로 하는 query string을 추가함으로써 선택할 수 있다.   
@@ -76,9 +76,9 @@ example
 ```http://localhost:4000/?id=Paris&views[]=influencer&views[]=review ```   
 위 경우 파리 키워드에 관한 인플루언서 페이지와 VIEW 페이지를 (query string 순서에 맞게) 순서대로 확인할 수 있다.
 구현된 page들의 종류는 아래와 같다. (각 page에 대한 자세한 사항은 WIKI 참고)
-    - 인플루언서 / query string value: *influencer*
-    - VIEW / query string value: *review*   
-    - 뉴스 / *news*   
-    - wiki / *wiki*
-    - 이미지 / *photo*
-    - 키워드에 따라 달라지는 고유 페이지 / *basic*
+- 인플루언서 / query string value: *influencer*     
+- VIEW / query string value: *review*        
+- 뉴스 / *news*        
+- wiki / *wiki*     
+- 이미지 / *photo*     
+- 키워드에 따라 달라지는 고유 페이지 / *basic*     
