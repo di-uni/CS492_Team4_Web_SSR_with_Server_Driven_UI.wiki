@@ -1,3 +1,13 @@
+# Overview
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-2.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-0.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-0.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-1.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-0.png>
+<br>
+<br>
+
+
 # Mock data
 ```
 {
@@ -101,7 +111,7 @@
             - detailinfo: array of 0. string(title) and 1. array of string(body) and 2. array of string(link)
 ```
 
-# Page
+# Page Details
 
 ## header
 - header는 모든 페이지마다 존재하며, sticky 속성을 가진다.
