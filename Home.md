@@ -12,7 +12,7 @@ This wiki contains the following pages:
     - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
     - [Influencer](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Influencer)
     - [Wiki](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Wiki)
-    - News
+    - [News](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/News)
     - [Photo](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Photo)
 - [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)
 - Naver 공유하기 api
