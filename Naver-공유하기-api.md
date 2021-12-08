@@ -19,8 +19,7 @@ function shareNaverLink(url, title) {
 ```
 공식 문서에 명시되어 있듯이 공유할 URL과 title을 미리 인코딩해주었고, 500x500 사이즈의 새로운 창을 띄워 팝업창과 같은 형태로 공유하기 기능을 제공한다.
 
-본 프로젝트에서는 
-Morevert 버튼의 '공유하기' 메뉴를 클릭시 해당 함수를 호출하도록 설정하였다.
+본 프로젝트에서는 Morevert 버튼의 '공유하기' 메뉴를 클릭시 해당 함수를 호출하도록 설정하였다.
 ```
 <MorevertMenuItem props = {{
      "onClick": () => {
