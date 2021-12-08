@@ -35,20 +35,18 @@
 ## Function
 ### 펼쳐보기, 접기 버튼 
 버튼 클릭이벤트가 발생하면, 동영상 리스트의 양을 조절하는 기능을 가지고 있다.
-- 펼쳐보기 버튼
 
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall.png>
+- 펼쳐보기 버튼  
+   <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall.png>
     
-- 접기 버튼
-
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold.png>    
-
+- 접기 버튼    
+   <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold.png>       
 
 - 사용예시
-<img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen.png>    
-<img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen2.png>    
-<img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold_fullscreen.png>    
-     기본 ( 4개의 동영상 리스트 ) - 펼쳐보기 버튼 클릭시 ( 8개의 동영상 리스트 ) - 접기 버튼 클릭시 ( 4개의 동영상 리스트 )
+<img height=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/viewall_fullscreen.png>    
+<img height=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/fold_fullscreen.png>    
+     기본 ( 4개의 동영상 리스트, '펼쳐보기' 버튼 ) - 펼쳐보기 버튼 클릭시 ( 8개의 동영상 리스트, '접기'로 버튼의 UI가 변경됨 ) 
+
 
 
 ## Mockdata
