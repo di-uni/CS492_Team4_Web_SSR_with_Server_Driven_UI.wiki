@@ -199,25 +199,66 @@ Naver 공유하기 api
 
 ## VIEW
 
-<참고사항> 3개의 태그에 대해서만 구현 <br>
+## Overview
+- 키워드 불국사, 파리에 대해 구현
+- 태그 전체, 카페글, 날씨에 대해 구현
+- VIEW 페이지는 3개의 옵션, Basic, Timeline, Multimedia가 있다.
 
-Keywords: 불국사, 파리 <br>
-Tags: 전체, 카페글, 날씨 <br>
+### Header
+<img width="661" alt="스크린샷 2021-12-08 오후 3 23 40" src="https://user-images.githubusercontent.com/41234227/145158954-b35ad3a6-510e-4c21-b2d6-6138e0859226.png">
 
+### View option choose button
+**Basic| Timeline | Multimedia** <br>
+<img width="170" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
 
-There are 3 view options of VIEW page - Basic, Timeline, Multimedia. Each can be chosen by clicking top right most 3 icons like below.
+- 이 아이콘 3개 클릭을 통해 뷰 방식을 전환할 수 있다.
+### Morecontents Link
 
-<img width="118" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
+<img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
 
-### View Basic
+- 더보기 버튼을 통해 링크로 이동하면 더 많은 VIEW항목을 볼 수 있다.
+- 사용된 컴포넌트: MoreContent
+
+### Posts
+- 포스트들은 각 3개의 뷰 방식으로 구성될 수 있다.
+
+### 1. View Basic
 <img width="767" alt="스크린샷 2021-12-08 오전 12 02 02" src="https://user-images.githubusercontent.com/41234227/145053370-d121a053-d91f-46d7-b883-5e8aa4054ee3.png">
+
+- 기본 뷰 방식
+
 <img width="766" alt="스크린샷 2021-12-08 오전 12 04 37" src="https://user-images.githubusercontent.com/41234227/145053813-45c96286-6dd9-4e32-b54f-16501a1da720.png">
 
-### View Timeline
+- 카페 글이어서 카페 댓글이 있는 경우는 위 사진과 같이 댓글을 보여주는 컴포넌트인 Comments가 포함되어 있다.
+- 각 이미지는 하나만 보여줄 수도 있고, ImageScroll을 이용해 스크롤할 수 있는 이미지들을 보여줄 수 있다. 이는 Mockdata에 이미지 개수가 1개 또는 여러 개냐에 따라 다른 옵션으로 구현되어 있다.
+- 해당 글의 작성자의 더 많은 글을 리스트로 보여주는 LinkArea, 또는 회색 박스로 보여주는 GrayboxLink가 있을 수 있다.
+- 해당 글과 관련된 태그를 보여주는 컴포넌트인 TagArea가 있을 수 있다.
+- 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
+
+- 사용된 컴포넌트: PostCard(ImageScroll, GrayboxLink, Comments, TagArea, LinkArea, MoreVert)
+
+### 2. View Timeline
 <img width="767" alt="스크린샷 2021-12-08 오전 12 05 15" src="https://user-images.githubusercontent.com/41234227/145053918-fdbfc23e-2029-49e2-86a1-06cce2ebb1ff.png">
 
-### View Multimedia
+- 타임라인 뷰 방식. 글을 시간순으로 정렬하여 최신 것부터 보여준다. 같은 날짜끼리는 묶어서 보여준다.
+- 이미지를 안보여 줄 수도 있고, ImageScroll을 이용해 스크롤할 수 있는 이미지들을 보여줄 수 있다. 이는 Mockdata에 이미지 개수가 1개 또는 여러 개냐에 따라 다른 옵션으로 구현되어 있다.
+- 해당 글의 작성자의 더 많은 글을 리스트로 보여주는 LinkArea가 있을 수 있다.
+- 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
+
+- 사용된 컴포넌트: ViewCardTimeline(ImageScroll,LinkArea, MoreVert)
+
+### 3. View Multimedia
 <img width="764" alt="스크린샷 2021-12-08 오전 12 06 32" src="https://user-images.githubusercontent.com/41234227/145054151-2a5eb870-01b6-4adc-bd0f-497476de0522.png">
+
+- 멀티미디어 뷰 방식. 사진을 크게 보여주고 아래 내용과 태그를 보여준다.
+- 해당 글과 관련된 태그를 보여주는 컴포넌트인 TagArea가 있을 수 있다.
+- 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
+
+- 사용된 컴포넌트: ViewCardMultimedia(TagArea, MoreVert)
+
+## Components
+
+
 
 
 # Reusable Components
@@ -225,11 +266,28 @@ There are 3 view options of VIEW page - Basic, Timeline, Multimedia. Each can be
 ### MoreContent
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
 
+- 대부분의 화면(인플루언서, VIEW, 위키, 뉴스, 이미지)에서 더보기로 이동하는 항목이 있는데, 이를 컴포넌트화 하여 재사용성을 높였다.
+- props를 통해 더보기 앞에 넣을 텍스트와 이동할 링크를 받아온다.
+
 ### ImageScroll
-<img width="767" alt="스크린샷 2021-12-07 오후 9 12 34" src="https://user-images.githubusercontent.com/41234227/145026987-90b218c4-e2f1-4fc6-bd90-e1435f64bfff.png">
+- View Basic (In PostCard component)
+<img width="661" alt="스크린샷 2021-12-08 오후 3 55 49" src="https://user-images.githubusercontent.com/41234227/145162686-e40de01b-0a56-4bef-a1a7-981b642c3531.png">
 
-<img width="767" alt="스크린샷 2021-12-07 오후 9 14 29" src="https://user-images.githubusercontent.com/41234227/145027222-95eaa982-d788-4ea4-a2c8-e8ab4d095136.png">
+- View Timeline (In ViewCardTimeline component)
+<img width="659" alt="스크린샷 2021-12-08 오후 3 56 12" src="https://user-images.githubusercontent.com/41234227/145162728-7095e87e-b878-4d45-8d48-329cf9f9c378.png">
 
-### GrayboxLink
+- View Influencer (In ViewCardMultimedia component)
+<img width="662" alt="스크린샷 2021-12-08 오후 3 56 38" src="https://user-images.githubusercontent.com/41234227/145162770-a510d391-1979-45a0-a208-c9bdb78bf68c.png">
+
+- 위와 같이 3개의 화면에서 각각 다르게 쓰일 수 있다. 
+- 모두 css가 달라서 코드 중복을 줄이기 위해 classnames라는 모듈을 활용해서 구현하였다. 
+
+### GrayboxLink 
+- View Basic (In PostCard component)
 <img width="768" alt="스크린샷 2021-12-07 오후 9 15 19" src="https://user-images.githubusercontent.com/41234227/145027326-3f082500-faef-45ef-9825-c245add7d3d3.png">
+
+- Influencer 
 <img width="771" alt="스크린샷 2021-12-07 오후 9 13 41" src="https://user-images.githubusercontent.com/41234227/145027127-a79b0b19-218b-4bc9-ad7a-3da9b94cafd9.png">
+
+- 위와 같이 2개의 화면에서 각각 다르게 쓰일 수 있다. 
+- VIEW basic을 위해서는 태그에 들어갈 텍스트를 props로 받고, Influencer를 위해서는 몇개의 더보기가 있는지 숫자를 props로 받는다. 
