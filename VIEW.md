@@ -1,30 +1,37 @@
-## Overview
+# Overview
 - 키워드 불국사, 파리에 대해 구현
 - 태그 전체, 카페글, 날씨에 대해 구현
 - VIEW 페이지는 3개의 옵션, Basic, Timeline, Multimedia가 있다.
 
-### Header
+## Header
 <img width="661" alt="스크린샷 2021-12-08 오후 3 23 40" src="https://user-images.githubusercontent.com/41234227/145158954-b35ad3a6-510e-4c21-b2d6-6138e0859226.png">
+<br>
 
 ### View option choose button
-**Basic| Timeline | Multimedia** <br>
+
 <img width="170" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
 
-- 이 아이콘 3개 클릭을 통해 뷰 방식을 전환할 수 있다.
-### Tag buttons
+**Basic| Timeline | Multimedia** <br>
+
+이 아이콘 3개 클릭을 통해 뷰 방식을 전환할 수 있다.
+<br>
+## Tag buttons
 <img width="659" alt="스크린샷 2021-12-08 오후 4 09 22" src="https://user-images.githubusercontent.com/41234227/145164302-9f142542-ef24-4253-b27b-c994db2945bc.png">
 
 - 각 태그를 눌러서 해당 포스트들을 로딩할 수 있다.
 - 현재 전체, 카페글, 날씨 태그에 대해 구현되어 있다.
+<br>
 
-### Morecontents Link
+## Morecontents Link
 
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
 
 - 더보기 버튼을 통해 링크로 이동하면 더 많은 VIEW항목을 볼 수 있다.
 - 사용된 컴포넌트: MoreContent
+<br>
+<br>
 
-### Posts
+## Posts
 - 포스트들은 각 3개의 뷰 방식으로 구성될 수 있다.
 
 ### 1. View Basic
@@ -41,6 +48,7 @@
 - 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
 
 - 사용된 컴포넌트: PostCard(ImageScroll, GrayboxLink, Comments, TagArea, LinkArea, MoreVert)
+<br>
 
 ### 2. View Timeline
 <img width="767" alt="스크린샷 2021-12-08 오전 12 05 15" src="https://user-images.githubusercontent.com/41234227/145053918-fdbfc23e-2029-49e2-86a1-06cce2ebb1ff.png">
@@ -51,6 +59,7 @@
 - 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
 
 - 사용된 컴포넌트: ViewCardTimeline(ImageScroll,LinkArea, MoreVert)
+<br>
 
 ### 3. View Multimedia
 <img width="764" alt="스크린샷 2021-12-08 오전 12 06 32" src="https://user-images.githubusercontent.com/41234227/145054151-2a5eb870-01b6-4adc-bd0f-497476de0522.png">
@@ -60,6 +69,7 @@
 - 각 글에서 MoreVert(...) 버튼을 통해 공유하기, keep하기를 할 수 있다.
 
 - 사용된 컴포넌트: ViewCardMultimedia(TagArea, MoreVert)
+<br>
 
 ## Components
 
@@ -77,8 +87,11 @@
 
 ### Tags related
 <img width="659" alt="스크린샷 2021-12-08 오후 4 10 07" src="https://user-images.githubusercontent.com/41234227/145164395-b5ab90f9-caa6-48da-97f5-dc81ced22717.png">
+<br>
+<br>
 
-## Mockdata
+# Mockdata
+
 ```
 "review": {
     "tags": [
