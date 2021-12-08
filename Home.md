@@ -8,8 +8,11 @@ This wiki contains the following pages:
 - Introduction - This page
 - Getting Started
 - Structure
-- Pages
-    - View
-    - influencer
-- Reusable Components
+- [Pages](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Pages)
+    - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
+    - Influencer
+    - Wiki
+    - News
+    - [Photo](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Photo)
+- [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)
 - Naver 공유하기 api
