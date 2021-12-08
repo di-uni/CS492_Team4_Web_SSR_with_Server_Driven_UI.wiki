@@ -50,15 +50,21 @@ Influencer 화면 내에서는 해당 페이지로 이동하는 href, link 기�
 Influencer의 경우, mock data로 
 
 ```
-- photo: 이미지 페이지 json data for each keywords
-    - tags: json(list of tags to click)
-        - tag_name: string(name of the tag)
-        - tag_image_url: string(little photo loading path comes with tag_name)
-        - tagURL: string(When you click each tags, you will move to tagURL link)
-    - images: json(9 images listed in grid view)
-        - img_path: (path for loading image)
-        - img_url: (links when you click image)
-    - image_more: string(link for '이미지 더보기') 
+- data: array (list of data per component)
+    - name: string()
+    - type: string()
+    - place: string()
+    - fans: string()
+    - blogdetails: string()
+    - avatar_name_url: string()
+    - detailsdepth: array (consist of strings)
+    - title: string()
+    - content: string()
+    - title_content_url: string()
+    - title_content_url: string()
+    - title_content_url: string()
+    - title_content_url: string()
+    - title_content_url: string()
 name: 인플루언서 이름, type: 인플루엔서 종류, place: 전문 장소, fans: 팬수, blogdetails: 블로그 항목, title: 글 제목, content: 글 내용, date: 게시일자, url: 이미지 저장 위치 및 연결되는 링크 주소, images, keyword: 고유 키워드 (불국사 혹은 파리), key: 고유 키값] 으로 이루어져있습니다. 
 ```
 
