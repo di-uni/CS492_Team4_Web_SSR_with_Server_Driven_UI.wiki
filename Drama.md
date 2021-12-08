@@ -7,6 +7,7 @@
 - Keywords: 술꾼도시여자들  
 - 사용한 Component: MoreVert(해당 부분 링크 연결)
 
+## Page Detail
 ### Header
 - 기본 헤더     
     : 페이지 제목과 카테고리, Morevert Component, 그리고 메뉴바 버튼('전체', '기본정보' 등)으로 구성되어있다.    
