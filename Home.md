@@ -18,4 +18,4 @@ This wiki contains the following pages:
         - [술꾼도시여자들 공식영상](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Drama)
         - 불국사
 - [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)
-- Naver 공유하기 api
+- [Naver 공유하기 api](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Naver-공유하기-api)
