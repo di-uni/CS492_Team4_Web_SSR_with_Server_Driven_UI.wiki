@@ -1,5 +1,5 @@
 - [Home](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki)
-- Getting Started
+- [Getting Started](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Getting_Started)
 - [Structure](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Structure)
 - [Pages](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Pages)
     - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
