@@ -39,4 +39,4 @@
 <img width="659" alt="스크린샷 2021-12-08 오후 4 10 07" src="https://user-images.githubusercontent.com/41234227/145164395-b5ab90f9-caa6-48da-97f5-dc81ced22717.png">
 
 - 위와 같이 해당 포스트와 연계된 태그들을 보여주고, 이를 누르면 관련 링크로 이동한다.
-- VIEW basic(PostCard)와 VIEW timeline(ViewCardTimeline)에서 활용된다.
+- VIEW basic(PostCard)와 VIEW multimedia(ViewCardMultimedia)에서 활용된다.
