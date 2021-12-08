@@ -1,4 +1,3 @@
-# Structure
 ## Render server
 - 사용자의 요청에 따른 페이지를 생성하는 서버(render_server)
     - Nextjs 기반의 서버
