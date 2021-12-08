@@ -114,7 +114,7 @@
 
 ## header
 - header는 모든 페이지마다 존재하며, sticky 속성을 가진다.
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-2.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-2.png>
 <br>
 <br>
 
@@ -148,7 +148,7 @@
 ## 두 번째 페이지
 - 비디오, 기본 정보, 설명, 부가정보를 보여준다.
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-0.png>
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-1.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-0.png>
 <br>
 <br>
 
@@ -172,7 +172,7 @@
 
 
 - 부가정보의 경우 각 항목마다 지식백과의 해당 항목으로 링크가 걸려있다.
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-0.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-3.png>
 <br>
 <br>
 
@@ -180,14 +180,14 @@
 ## 세 번째 페이지
 - 사진들을 보여준다.
 - 사진을 넣을 때 사진의 높이와 너비의 비율을 유지하고, 각 줄마다 같은 높이가 되며 가로를 꽉 채우도록 크기를 조절한다.
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-0.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-1.png>
 <br>
 <br>
 
 
 - 기본으로 12개의 사진들을 보여주고 펼쳐보기를 누를 때마다 12개의 사진들을 추가하며, 접기를 누르면 12개의 사진만 남기고 나머지를 지운다.
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-1.png>
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-2.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-4.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-5.png>
 <br>
 <br>
 
