@@ -1,8 +1,11 @@
 # Overview
+<img width="767" alt="스크린샷 2021-12-08 오전 12 02 02" src="https://user-images.githubusercontent.com/41234227/145053370-d121a053-d91f-46d7-b883-5e8aa4054ee3.png">
+
 - 키워드 불국사, 파리에 대해 구현
 - 태그 전체, 카페글, 날씨에 대해 구현
 - VIEW 페이지는 3개의 옵션, Basic, Timeline, Multimedia가 있다.
 
+# Page Details
 ## Header
 <img width="661" alt="스크린샷 2021-12-08 오후 3 23 40" src="https://user-images.githubusercontent.com/41234227/145158954-b35ad3a6-510e-4c21-b2d6-6138e0859226.png">
 <br>
@@ -201,6 +204,7 @@
 ```
 - 참고사항: 경주 불국사, 파리 키워드에 대하여 "전체", "카페", "날씨" 3가지 태그에 한해서 구현했습니다.
 
+```
 - review: VIEW 페이지 json data for each keywords
     - tags: tags are for list of tags to click.
         - tag_name: name of the tag. If you click the tag, the contents of VIEW page will be changed according to it.
@@ -224,6 +228,7 @@
         - gray_link: json(for GrayBoxLink of each posts) 
             - gray_tag: string(text for hashtag)
             - link: string(link for graybox posts)
-    - view_more: link for 'VIEW 더보기' 
+    - view_more: link for 'VIEW 더보기'
+``` 
 
 <br>
