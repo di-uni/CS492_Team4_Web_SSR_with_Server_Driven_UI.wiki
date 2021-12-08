@@ -59,7 +59,7 @@ Default : Bulguksa
 Possible(only one id) : ex) ?id=Bulguksa, ?id=Paris, ?id=WorkLaterDrinkNow
 Impossible : Other keywords
 ```
-
+examples)
     (불국사) http://localhost:4000/?id=Bulguksa     
     (파리)   http://localhost:4000/?id=Paris    
     (술꾼도시여자들) http://localhost:4000/?id=WorkLaterDrinkNow 
@@ -72,8 +72,10 @@ Default : all
 Possible(multiple views) : ex) views[]=review, views[]=influencer&views[]=photo
 Impossible : Nothing(But not loaded)
 ```
-example
-```http://localhost:4000/?id=Paris&views[]=influencer&views[]=review ```   
+example)
+```
+http://localhost:4000/?id=Paris&views[]=influencer&views[]=review 
+```   
 위 경우 파리 키워드에 관한 인플루언서 페이지와 VIEW 페이지를 (query string 순서에 맞게) 순서대로 확인할 수 있다.
 구현된 page들의 종류는 아래와 같다. (각 page에 대한 자세한 사항은 WIKI 참고)
 - 인플루언서 / query string value: *influencer*     
