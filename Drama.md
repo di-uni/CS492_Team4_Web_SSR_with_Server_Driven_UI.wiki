@@ -22,7 +22,7 @@
 
 
 - 전체화면 속 스크롤 이벤트 시의 헤더    
-     : 스크롤 이벤트 시에도 헤더를 확인할 수 있도록 sticky 기능을 사용하였고, 스크롤 이벤트가 발생하면 일부 정보는 hidden 처리된 것을 확인할 수 있다.       
+     : 스크롤 이벤트 시에도 헤더를 확인할 수 있도록 상단에 헤더가 고정되는 sticky 기능을 사용하였고, 스크롤 이벤트가 발생하면 일부 정보는 hidden 처리된 것을 확인할 수 있다.       
     <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/header_scrolled_fullscreen.png>    
 
 
