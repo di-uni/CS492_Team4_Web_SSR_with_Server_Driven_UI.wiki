@@ -1,11 +1,10 @@
 ### MoreVert
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/icon.png>     
-  
-    이에 해당하는 아이콘 버튼으로 PostCard, Basic 페이지 등에서 사용된다.    
+- <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/icon.png>     
+   이에 해당하는 아이콘 버튼으로 PostCard, Basic 페이지 등에서 사용된다.    
 
-      <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_in_postcard.png>   
+<img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_in_postcard.png>   
         (inactive 상태의 버튼)
-      <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_active_in_postcard.png>   
+<img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_active_in_postcard.png>   
     (active 상태의 버튼)
   
 다음과 같은 3가지 기능을 가지고 있다.    
