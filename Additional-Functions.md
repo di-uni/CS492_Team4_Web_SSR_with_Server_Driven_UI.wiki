@@ -7,4 +7,5 @@ tab menu click event 처리
 
 ### 뉴스의 sorting 기능
 
-### morevert (...) 버튼 속 공유하기 기능
+### Morevert 버튼 속 공유하기 기능
+네이버 api 연동 기능을 충족시키기 위해 해당 기능을 추가하였다.
