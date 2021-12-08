@@ -1,10 +1,12 @@
 # Overview
+<img width="660" alt="스크린샷 2021-12-08 오후 4 52 20" src="https://user-images.githubusercontent.com/41234227/145169693-5db40d7d-48a9-4822-b08b-c9a77c62792a.png">
+
 - 키워드 파리에 대해 구현
 - 태그 클릭시 링크 이동
 - 9개의 이미지
 - 더보기 클릭시 링크 이동
-<img width="660" alt="스크린샷 2021-12-08 오후 4 52 20" src="https://user-images.githubusercontent.com/41234227/145169693-5db40d7d-48a9-4822-b08b-c9a77c62792a.png">
 
+# Page Details
 ## Header
 <img width="661" alt="스크린샷 2021-12-08 오후 4 47 24" src="https://user-images.githubusercontent.com/41234227/145169087-424acf64-1803-49aa-8952-85d0732def30.png">
 
