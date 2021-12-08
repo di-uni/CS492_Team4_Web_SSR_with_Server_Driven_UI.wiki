@@ -7,15 +7,15 @@
 <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/morevert_active_in_postcard.png>   
     (active 상태의 버튼)
   
-다음과 같은 3가지 기능을 가지고 있다.    
+- 다음과 같은 3가지 기능을 가지고 있다.    
 
-- '공유하기' 기능  - 네이버 api 사용하여 관련 링크를 네이버 블로그 또는 카페에 공유하기     
+    - '공유하기' 기능  - 네이버 api 사용하여 관련 링크를 네이버 블로그 또는 카페에 공유하기     
 
-   <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/share.png>    
-- 'keep에 저장' 기능  - 클릭시 '저장된 문서입니다.' 로 메뉴 버튼 UI 변경     
+       <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/share.png>    
+    - 'keep에 저장' 기능  - 클릭시 '저장된 문서입니다.' 로 메뉴 버튼 UI 변경     
 
-   <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/keep.png>    
-- 'keep 바로가기' 기능 - 클릭시 Naver Keep 페이지 ( https://keep.naver.com ) 으로 연결
+       <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/keep.png>    
+    - 'keep 바로가기' 기능 - 클릭시 Naver Keep 페이지 ( https://keep.naver.com ) 으로 연결
 
 ### MoreContent
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
