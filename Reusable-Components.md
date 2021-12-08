@@ -42,6 +42,7 @@
 - VIEW basic(PostCard)와 VIEW multimedia(ViewCardMultimedia)에서 활용된다.
 
 ### Bulguksa
+- Library 재사용을 통해 두 페이지에서 반복되는 요소들을 최소한의 코드로 구현했습니다.
 #### Middletitlle
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-1.png>
 <br>
