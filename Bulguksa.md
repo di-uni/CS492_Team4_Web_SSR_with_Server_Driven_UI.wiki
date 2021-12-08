@@ -100,3 +100,84 @@
             - text: string(for bulguksa second page title)
             - detailinfo: array of 0. string(title) and 1. array of string(body) and 2. array of string(link)
 ```
+
+# Page
+
+## header
+- header는 모든 페이지마다 존재하며, sticky 속성을 가진다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-2.png>
+<br>
+<br>
+
+
+- header의 button을 클릭 시 원본은 해당 페이지로 링크가 걸려있으나, page component를 변경하는 방식으로 구현했다.(hook을 사용하기 위해서 변경)
+## 첫 번째 페이지
+- 불국사의 사진들, 기본 정보와 주변 문화재를 보여준다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-0.png>
+<br>
+<br>
+
+
+- 불국사의 사진들과 주변 문화재의 경우 보이지 않는 스크롤을 사용했으며 각 항목마다 포토 페이지로 링크가 걸려있다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-4.png>
+<br>
+<br>
+
+
+- 불국사의 사진들의 경우 전체 사진의 수를 스크롤 우측 하단에 표시한다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-3.png>
+<br>
+<br>
+
+
+- 버튼을 클릭 시 각각 지도, 공유하기와 연동되며, 이 중 공유하기를 구현했다.(Naver API 사용하기 위해서)
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-1.png>
+<br>
+<br>
+
+
+## 두 번째 페이지
+- 비디오, 기본 정보, 설명, 부가정보를 보여준다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-0.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-1.png>
+<br>
+<br>
+
+
+- 비디오의 경우 재생이 되지 않으며, 재생 시간을 우측 하단에 표시하고, 누르면 해당 페이지로 링크된다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-2.png>
+<br>
+<br>
+
+
+- 버튼을 클릭 시 각각 지도, 공유하기와 연동되며, 이 중 고유하기를 구현했다.(Naver API 사용하기 위해서)
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-2-1.png>
+<br>
+<br>
+
+
+- 설명의 경우 더보기를 누르면 지식백과의 항목으로 링크된다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-3.png>
+<br>
+<br>
+
+
+- 부가정보의 경우 각 항목마다 지식백과의 해당 항목으로 링크가 걸려있다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-4.png>
+<br>
+<br>
+
+
+## 세 번째 페이지
+- 사진들을 보여준다.
+- 사진을 넣을 때 사진의 높이와 너비의 비율을 유지하고, 각 줄마다 같은 높이가 되며 가로를 꽉 채우도록 크기를 조절한다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-0.png>
+<br>
+<br>
+
+
+- 기본으로 12개의 사진들을 보여주고 펼쳐보기를 누를 때마다 12개의 사진들을 추가하며, 접기를 누르면 12개의 사진만 남기고 나머지를 지운다.
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-1.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-4-2.png>
+<br>
+<br>
