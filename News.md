@@ -27,7 +27,7 @@
 ## Function
 ### sorting
 Header에 있는 관련도순, 최신순 버튼 클릭이벤트가 발생하면, 해당 순서에 맞게 컴포넌트를 재정렬한다.   
-- 관련도순인 경우  /  최신순인 경우.    
+- 관련도순인 경우  /  최신순인 경우    
 <img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news.png>
 <img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news_sort_lastest.png>    
 
