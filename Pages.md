@@ -1,7 +1,7 @@
 다음과 같은 화면들이 존재합니다.
 
 - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
-- Influencer
+- [Influencer](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Influencer)
 - Wiki
 - News
 - [Photo](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Photo)
