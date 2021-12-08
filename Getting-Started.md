@@ -45,5 +45,7 @@ $ npm run web
 Open https://localhost:4000 to view it in the browser.
 
 ### View option
+```
 ?id : Default : Bulguksa, Possible : Bulgulsa, Paris, WorkLaterDrinkNow, Impossible : Other keywords
 ?view : Default : all, Possible : ex) view[]=view&view[]=influencer&view[]=photo, Impossible : Nothing(But not loaded)
+```
