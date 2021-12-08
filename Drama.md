@@ -16,7 +16,7 @@
    
 
 - 스크롤 이벤트 시의 헤더    
-     : 스크롤 이벤트 발생 시 기본 헤더의 카테고리 정보와 Morevert Component가 hidden 처리된다.    
+     : 스크롤 이벤트 발생 시 기본 헤더의 카테고리 정보와 Morevert 버튼이 hidden 처리된다.    
 
     <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/work_later_drink_now/header_scrolled.png>    
 
