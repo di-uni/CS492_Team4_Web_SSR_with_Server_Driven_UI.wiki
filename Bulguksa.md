@@ -172,7 +172,7 @@
 
 
 - 부가정보의 경우 각 항목마다 지식백과의 해당 항목으로 링크가 걸려있다.
-<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-3-4.png>
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-6-0.png>
 <br>
 <br>
 
