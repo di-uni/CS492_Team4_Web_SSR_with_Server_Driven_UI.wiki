@@ -15,12 +15,14 @@
        <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/keep.png>    
     - 'keep 바로가기' 기능 - 클릭시 Naver Keep 페이지 ( https://keep.naver.com ) 으로 연결
 
+----
 ### MoreContent
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
 
 - 대부분의 화면(인플루언서, VIEW, 위키, 뉴스, 이미지)에서 더보기로 이동하는 항목이 있는데, 이를 컴포넌트화 하여 재사용성을 높였다.
 - props를 통해 더보기 앞에 넣을 텍스트와 이동할 링크를 받아온다.
 
+----
 ### ImageScroll
 - View Basic (In PostCard component)
 <img width="661" alt="스크린샷 2021-12-08 오후 3 55 49" src="https://user-images.githubusercontent.com/41234227/145162686-e40de01b-0a56-4bef-a1a7-981b642c3531.png">
@@ -34,6 +36,7 @@
 - 위와 같이 3개의 화면에서 각각 다르게 쓰일 수 있다. 
 - 모두 css가 달라서 코드 중복을 줄이기 위해 classnames라는 모듈을 활용해서 구현하였다. 
 
+----
 ### GrayboxLink 
 - View Basic (In PostCard component)
 <img width="768" alt="스크린샷 2021-12-07 오후 9 15 19" src="https://user-images.githubusercontent.com/41234227/145027326-3f082500-faef-45ef-9825-c245add7d3d3.png">
@@ -44,6 +47,7 @@
 - 위와 같이 2개의 화면에서 각각 다르게 쓰일 수 있다. 
 - VIEW basic을 위해서는 태그에 들어갈 텍스트를 props로 받고, Influencer를 위해서는 몇개의 더보기가 있는지 숫자를 props로 받는다. 
 
+----
 ### LinkArea
 
 <img width="650" alt="스크린샷 2021-12-08 오후 4 09 44" src="https://user-images.githubusercontent.com/41234227/145164344-c04f6b93-2a23-4ab0-b18a-cea6320bf6be.png">
@@ -51,6 +55,7 @@
 - 위와 같이 해당 포스트의 작성자가 작성한 다른 글들을 추가로 보여준다.
 - VIEW basic(PostCard)와 VIEW timeline(ViewCardTimeline)에서 활용된다.
 
+----
 ### TagArea
 
 <img width="659" alt="스크린샷 2021-12-08 오후 4 10 07" src="https://user-images.githubusercontent.com/41234227/145164395-b5ab90f9-caa6-48da-97f5-dc81ced22717.png">
@@ -58,6 +63,7 @@
 - 위와 같이 해당 포스트와 연계된 태그들을 보여주고, 이를 누르면 관련 링크로 이동한다.
 - VIEW basic(PostCard)와 VIEW multimedia(ViewCardMultimedia)에서 활용된다.
 
+----
 ### Bulguksa
 - Library 재사용을 통해 두 페이지에서 반복되는 요소들을 최소한의 코드로 구현했습니다.
 #### Middletitlle
