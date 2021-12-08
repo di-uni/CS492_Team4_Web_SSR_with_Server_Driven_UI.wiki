@@ -40,3 +40,21 @@
 
 - 위와 같이 해당 포스트와 연계된 태그들을 보여주고, 이를 누르면 관련 링크로 이동한다.
 - VIEW basic(PostCard)와 VIEW multimedia(ViewCardMultimedia)에서 활용된다.
+
+### Bulguksa
+#### Middletitlle
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-1.png>
+<br>
+<br>
+#### Datailinfo
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-2.png>
+<br>
+<br>
+#### Textexpand
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-3.png>
+<br>
+<br>
+#### Buttonarea
+<img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/S2-5-4.png>
+<br>
+<br>
