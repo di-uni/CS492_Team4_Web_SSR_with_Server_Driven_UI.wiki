@@ -7,11 +7,11 @@ This wiki contains the following pages:
 
 - Introduction - This page
 - Getting Started
-- Structure
+- [Structure](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Structure)
 - [Pages](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Pages)
     - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
     - [Influencer](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Influencer)
-    - Wiki
+    - [Wiki](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Wiki)
     - News
     - [Photo](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Photo)
 - [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)
