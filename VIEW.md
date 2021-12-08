@@ -212,6 +212,12 @@ Naver 공유하기 api
 <img width="170" alt="스크린샷 2021-12-08 오전 12 00 05" src="https://user-images.githubusercontent.com/41234227/145052977-6c42ad19-de84-41ea-b4d3-5494904256c7.png">
 
 - 이 아이콘 3개 클릭을 통해 뷰 방식을 전환할 수 있다.
+### Tag buttons
+<img width="659" alt="스크린샷 2021-12-08 오후 4 09 22" src="https://user-images.githubusercontent.com/41234227/145164302-9f142542-ef24-4253-b27b-c994db2945bc.png">
+
+- 각 태그를 눌러서 해당 포스트들을 로딩할 수 있다.
+- 현재 전체, 카페글, 날씨 태그에 대해 구현되어 있다.
+
 ### Morecontents Link
 
 <img width="801" alt="스크린샷 2021-12-07 오후 9 10 09" src="https://user-images.githubusercontent.com/41234227/145026688-fb04ec95-db89-4a6e-8176-da2db9e5ee79.png">
@@ -258,8 +264,20 @@ Naver 공유하기 api
 
 ## Components
 
+### Image Scroller (View Basic, View Timeline)
+<img width="661" alt="스크린샷 2021-12-08 오후 3 55 49" src="https://user-images.githubusercontent.com/41234227/145162686-e40de01b-0a56-4bef-a1a7-981b642c3531.png">
 
+### Comments for cafe posts (View Basic)
+<img width="665" alt="스크린샷 2021-12-08 오후 4 21 41" src="https://user-images.githubusercontent.com/41234227/145165745-7ee18037-b1d2-4de0-bb65-818c9f79187c.png">
 
+### Link for other content (View Basic)
+<img width="768" alt="스크린샷 2021-12-07 오후 9 15 19" src="https://user-images.githubusercontent.com/41234227/145027326-3f082500-faef-45ef-9825-c245add7d3d3.png">
+
+### Links for other contents (View Basic, View Timeline)
+<img width="650" alt="스크린샷 2021-12-08 오후 4 09 44" src="https://user-images.githubusercontent.com/41234227/145164344-c04f6b93-2a23-4ab0-b18a-cea6320bf6be.png">
+
+### Tags related
+<img width="659" alt="스크린샷 2021-12-08 오후 4 10 07" src="https://user-images.githubusercontent.com/41234227/145164395-b5ab90f9-caa6-48da-97f5-dc81ced22717.png">
 
 # Reusable Components
 
@@ -276,7 +294,7 @@ Naver 공유하기 api
 - View Timeline (In ViewCardTimeline component)
 <img width="659" alt="스크린샷 2021-12-08 오후 3 56 12" src="https://user-images.githubusercontent.com/41234227/145162728-7095e87e-b878-4d45-8d48-329cf9f9c378.png">
 
-- View Influencer (In ViewCardMultimedia component)
+- View Influencer (In Influencer component)
 <img width="662" alt="스크린샷 2021-12-08 오후 3 56 38" src="https://user-images.githubusercontent.com/41234227/145162770-a510d391-1979-45a0-a208-c9bdb78bf68c.png">
 
 - 위와 같이 3개의 화면에서 각각 다르게 쓰일 수 있다. 
@@ -291,3 +309,17 @@ Naver 공유하기 api
 
 - 위와 같이 2개의 화면에서 각각 다르게 쓰일 수 있다. 
 - VIEW basic을 위해서는 태그에 들어갈 텍스트를 props로 받고, Influencer를 위해서는 몇개의 더보기가 있는지 숫자를 props로 받는다. 
+
+### LinkArea
+
+<img width="650" alt="스크린샷 2021-12-08 오후 4 09 44" src="https://user-images.githubusercontent.com/41234227/145164344-c04f6b93-2a23-4ab0-b18a-cea6320bf6be.png">
+
+- 위와 같이 해당 포스트의 작성자가 작성한 다른 글들을 추가로 보여준다.
+- VIEW basic(PostCard)와 VIEW timeline(ViewCardTimeline)에서 활용된다.
+
+### TagArea
+
+<img width="659" alt="스크린샷 2021-12-08 오후 4 10 07" src="https://user-images.githubusercontent.com/41234227/145164395-b5ab90f9-caa6-48da-97f5-dc81ced22717.png">
+
+- 위와 같이 해당 포스트와 연계된 태그들을 보여주고, 이를 누르면 관련 링크로 이동한다.
+- VIEW basic(PostCard)와 VIEW timeline(ViewCardTimeline)에서 활용된다.
