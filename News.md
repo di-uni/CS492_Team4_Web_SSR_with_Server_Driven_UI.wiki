@@ -1,5 +1,3 @@
-
-# 뉴스
 ## Overview
 
 <img src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news/overview.png>   
