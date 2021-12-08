@@ -72,10 +72,10 @@ Default : all
 Possible(multiple views) : ex) views[]=review, views[]=influencer&views[]=photo
 Impossible : Nothing(But not loaded)
 ```
-    ```http://localhost:4000/?id=Paris&views[]=influencer&views[]=review ```   
-    위 경우 파리 키워드에 관한 인플루언서 페이지와 VIEW 페이지를 (query string 순서에 맞게) 순서대로 확인할 수 있다.
-
-    구현된 page들의 종류는 아래와 같다. (각 page에 대한 자세한 사항은 WIKI 참고)
+example
+```http://localhost:4000/?id=Paris&views[]=influencer&views[]=review ```   
+위 경우 파리 키워드에 관한 인플루언서 페이지와 VIEW 페이지를 (query string 순서에 맞게) 순서대로 확인할 수 있다.
+구현된 page들의 종류는 아래와 같다. (각 page에 대한 자세한 사항은 WIKI 참고)
     - 인플루언서 / query string value: *influencer*
     - VIEW / query string value: *review*   
     - 뉴스 / *news*   
