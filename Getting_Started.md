@@ -4,17 +4,10 @@
 $ git clone https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI.git
 $ cd CS492_Team4_Web_SSR_with_Server_Driven_UI
 ```
-Clone the project and install all packages required for this project   
+Clone the project and install all packages required for this project by following step.   
 
-### Run web server
-```
-$ cd web_server
-$ npm install 
-$ npm run web
-```
 ### Run db server
 ```
-$ cd ..
 $ cd db_server
 $ npm install 
 $ npm run json
@@ -39,7 +32,9 @@ Runs the project after build.
 
 ### Run web server
 ```
+$ cd ..
 $ cd web_server
+$ npm install
 $ npm run web
 ```
 Open https://localhost:4000 to view it in the browser.
