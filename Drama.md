@@ -5,7 +5,8 @@
 
 - "술꾼도시여자들 공식영상" 페이지는 Header와 body로 구성되어있다.   
 - Keywords: 술꾼도시여자들  
-- 사용한 Component: MoreVert
+- 사용한 Component: MoreVert  
+   (*MoreVert Component 관련 내용은 [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)에서 확인할 수 있다.)  
 
 ## Page Detail
 ### Header
