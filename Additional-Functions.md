@@ -24,6 +24,5 @@
 
 ### Morevert 버튼 속 공유하기 기능
 - 실제 네이버에서는 존재하지 않는 기능이지만 네이버 api 연동 기능을 충족시키기 위해 해당 기능을 추가하였다.
-- Morevert 버튼 클릭 시 '공유하기', 'Keep에 저장', 'Keep에 바로가기' 메뉴 버튼이 나타나는데, 이 때 '공유하기' 버튼을 누르면 Naver 공유하기 api를 연동한 공유하기 창이 나타난다.   
-   
-       <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/share.png>  
+- Morevert 버튼 클릭 시 '공유하기', 'Keep에 저장', 'Keep에 바로가기' 메뉴 버튼이 나타나는데, 이 때 '공유하기' 버튼을 누르면 [Naver 공유하기 api](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Naver-공유하기-api)를 연동한 공유하기 창이 나타난다.   
+     <img width=500px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/morevert/share.png>  
