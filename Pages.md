@@ -1,4 +1,4 @@
-다음과 같은 화면들이 존재합니다.
+다음과 같은 화면들이 존재한다.
 
 - [VIEW](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/VIEW)
 - [Influencer](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Influencer)
