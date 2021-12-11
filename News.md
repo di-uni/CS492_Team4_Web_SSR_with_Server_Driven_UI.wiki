@@ -33,3 +33,39 @@ Header에 있는 관련도순, 최신순 버튼 클릭이벤트가 발생하면,
 
   
 ## Mockdata
+이번 프로젝트에서 사용한 News 페이지의 mockdata는 다음과 같다.
+```
+"news": {
+  "news_posts": [
+      { 
+          "publisherURL": "https://media.naver.com/press/031",
+          "publisherImgURL": "https://search.pstatic.net/common/?src=https%3A%2F%2Fmimgnews.pstatic.net%2Fimage%2Fupload%2Foffice_logo%2F031%2F2020%2F11%2F27%2Flogo_031_18_20201127143830.jpg&type=f54_54&expire=24&refresh=true",
+          "publisher": "아이뉴스24",
+          "date": "1638597660000",
+          "postURL": "https://n.news.naver.com/article/031/0000640420",
+          "title": "“저세상 텐션“ 술꾼도시여자들…역대급 인기 사그라들 줄 모른다",
+          "contents": "'술꾼'과 '도시 여자'란 신선한 단어의 조합이 이목을 끌고, 친구와 소소한 술 한잔에 담긴 여자들의 우애 그리고 걸판지게 내뱉는 대사들에 요즘 말로 '가슴이 웅장'해진다.'술도녀'는 1화를 무료 공개하는 파격적인 공개 방식을 택했다. 앞서 티빙은 킬러 콘텐츠였던 환승연애 1화를 유튜브에 무료로 공개하기도 했다. 아울러 몰아보기를 할 수 있도록 한 주에 2회씩 공개하고, 길이를 40분 안팎으로 제작해 숏폼 콘텐츠에 익숙한 MZ(밀레니얼+Z)세대를 공략했다.",
+          "contentsImgURL": "https://search.pstatic.net/common/?src=https%3A%2F%2Fimgnews.pstatic.net%2Fimage%2Forigin%2F031%2F2021%2F12%2F04%2F640420.jpg&type=ofullfill174_174&expire=2&refresh=true",
+          "relation": "0.9"
+      },
+      ...
+  ],
+  "news_more": "https://m.search.naver.com/search.naver?where=m_news&sm=mtb_nmr&query=%EC%88%A0%EA%BE%BC%EB%8F%84%EC%8B%9C%EC%97%AC%EC%9E%90%EB%93%A4&sort=0&nso=so:r,p:all" 
+}
+```
+
+아래는 뉴스 페이지를 구성하는 데이터에 대한 설명이다.
+```
+- mock data for news
+    - news_posts : array of json(for news post card component)
+        - publisherURL : string(link of publisher which provide the post)
+        - publisherImgURL: string(thumbnail image of publisher)
+        - publisher: string(name of publisher of the post)
+        - date: string(created date of post)
+        - postURL: string(for post card body link)
+        - title: string(for post card header title text)
+        - contents: string(for post card body text)
+        - contentsImgURL: string(link for post image)
+        - relation: string(relation of keyword)
+    - news_more : string(for more content)
+```
