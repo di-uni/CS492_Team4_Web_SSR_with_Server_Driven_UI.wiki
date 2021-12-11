@@ -4,7 +4,8 @@
 
 - "뉴스" 페이지는 header와 body로 구성되어있다.   
 - 확인 가능한 Keywords: 불국사, 파리, 술꾼도시여자들  
-- 사용한 Component: PostCard, MoreVert, MoreContent   (*각 Component의 관련 내용은 [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)에서 확인할 수 있다.)  
+- 사용한 Component: PostCard, MoreVert, MoreContent  
+   (*각 Component의 관련 내용은 [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)에서 확인할 수 있다.)  
 
 ## Page Detail
 ### Header
