@@ -4,7 +4,7 @@
 
 - "뉴스" 페이지는 header와 body로 구성되어있다.   
 - 확인 가능한 Keywords: 불국사, 파리, 술꾼도시여자들  
-- 사용한 Component: PostCard, MoreVert, MoreContent  
+- 사용한 Component: PostCard, MoreVert, DateConvertor, MoreContent  
    (*각 Component의 관련 내용은 [Reusable Components](https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/wiki/Reusable-Components)에서 확인할 수 있다.)  
 
 ## Page Detail
@@ -28,6 +28,8 @@
 ## Function
 ### sorting
 Header에 있는 관련도순, 최신순 버튼 클릭이벤트가 발생하면, 해당 순서에 맞게 컴포넌트를 재정렬한다.   
+관련도순 버튼을 클릭하면 뉴스 포스트의 순서를 관련도와 관련된 값('relation' key의 value)이 높은 순서대로 정렬하여 렌더링하고, 최신순 버튼을 클릭하면 'date' key의 value인 milliseconds 값이 높은 순서대로 정렬하여 렌더링한다.   
+
 - 관련도순인 경우  /  최신순인 경우    
 <img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news.png>
 <img width=400px src=https://github.com/di-uni/CS492_Team4_Web_SSR_with_Server_Driven_UI/blob/develop/screenshots/news_sort_lastest.png>    
