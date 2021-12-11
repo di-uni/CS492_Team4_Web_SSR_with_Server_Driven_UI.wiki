@@ -5,7 +5,7 @@
 
 - "술꾼도시여자들 공식영상" 페이지는 Header와 body로 구성되어있다.   
 - Keywords: 술꾼도시여자들  
-- 사용한 Component: MoreVert(해당 부분 링크 연결)
+- 사용한 Component: MoreVert
 
 ## Page Detail
 ### Header
